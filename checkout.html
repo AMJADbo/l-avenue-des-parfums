@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander — L'Avenue des Parfums</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span class="top-bar-text">Livraison gratuite à partir de 200 DH | توصيل مجاني ابتداءً من 200 درهم</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✦</span>
+                <div class="logo-text">
+                    <span class="logo-name">L'Avenue</span>
+                    <span class="logo-sub">des Parfums</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="mainNav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="products.html" class="nav-link">Tous les Produits</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn cart-btn" id="cartToggle" aria-label="Panier">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Passer la Commande</h1>
+        <p>Remplissez vos informations pour finaliser votre achat</p>
+    </div>
+
+    <!-- Checkout -->
+    <div class="container">
+        <div class="checkout-grid">
+            <div>
+                <!-- Shipping Info -->
+                <div class="checkout-section">
+                    <h3>Informations de Livraison</h3>
+                    <form id="checkoutForm" onsubmit="return false;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Prénom</label>
+                                <input type="text" id="firstName" placeholder="Votre prénom" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Nom</label>
+                                <input type="text" id="lastName" placeholder="Votre nom" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Téléphone</label>
+                            <input type="tel" id="phone" placeholder="+212 6XX-XXXXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email <span style="color:var(--text-lighter); font-weight:400;">(optionnel)</span></label>
+                            <input type="email" id="email" placeholder="votre@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Ville</label>
+                            <select id="city" required>
+                                <option value="">Choisir votre ville</option>
+                                <option value="casablanca">Casablanca</option>
+                                <option value="rabat">Rabat</option>
+                                <option value="marrakech">Marrakech</option>
+                                <option value="fes">Fès</option>
+                                <option value="tanger">Tanger</option>
+                                <option value="agadir">Agadir</option>
+                                <option value="meknes">Meknès</option>
+                                <option value="oujda">Oujda</option>
+                                <option value="kenitra">Kénitra</option>
+                                <option value="tetouan">Tétouan</option>
+                                <option value="safi">Safi</option>
+                                <option value="eljadida">El Jadida</option>
+                                <option value="nador">Nador</option>
+                                <option value="beniMellal">Béni Mellal</option>
+                                <option value="khouribga">Khouribga</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Adresse complète</label>
+                            <textarea id="address" rows="3" placeholder="Numéro, rue, quartier..." required></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Payment Method -->
+                <div class="checkout-section">
+                    <h3>Mode de Paiement</h3>
+                    <div style="display:flex; flex-direction:column; gap:12px;">
+                        <label style="display:flex; align-items:center; gap:12px; padding:16px; border:2px solid var(--accent); border-radius:var(--radius); cursor:pointer; background:var(--accent-light);">
+                            <input type="radio" name="payment" value="cod" checked style="accent-color:var(--accent);">
+                            <div>
+                                <strong>Paiement à la livraison (COD)</strong>
+                                <p style="font-size:0.82rem; color:var(--text-light); margin-top:2px;">Payez en espèces à la réception de votre colis</p>
+                            </div>
+                        </label>
+                        <label style="display:flex; align-items:center; gap:12px; padding:16px; border:1px solid var(--border); border-radius:var(--radius); cursor:pointer;">
+                            <input type="radio" name="payment" value="transfer" style="accent-color:var(--accent);">
+                            <div>
+                                <strong>Virement bancaire</strong>
+                                <p style="font-size:0.82rem; color:var(--text-light); margin-top:2px;">Les détails du virement vous seront envoyés par WhatsApp</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit -->
+                <button class="btn btn-primary btn-full" id="submitOrder" style="padding:16px; font-size:1rem;">Confirmer la Commande</button>
+                <p style="text-align:center; margin-top:12px; font-size:0.82rem; color:var(--text-lighter);">Vous recevrez une confirmation par WhatsApp</p>
+            </div>
+
+            <!-- Order Summary -->
+            <div>
+                <div class="order-summary">
+                    <h3>Résumé de la Commande</h3>
+                    <div id="checkoutItems">
+                        <!-- Filled by JS -->
+                    </div>
+                    <div class="order-total">
+                        <span>Total</span>
+                        <span id="checkoutTotal">0 MAD</span>
+                    </div>
+                </div>
+
+                <div style="margin-top:20px; padding:20px; background:var(--bg-gray); border-radius:var(--radius-lg);">
+                    <h4 style="font-size:0.88rem; margin-bottom:12px;">Garanties</h4>
+                    <div style="display:flex; flex-direction:column; gap:10px; font-size:0.82rem; color:var(--text-light);">
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <span style="color:var(--success);">✓</span>
+                            <span>Produits 100% authentiques</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <span style="color:var(--success);">✓</span>
+                            <span>Livraison sécurisée</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <span style="color:var(--success);">✓</span>
+                            <span>Support client via WhatsApp</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px;">
+                            <span style="color:var(--success);">✓</span>
+                            <span>Emballage soigné</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div style="height:60px;"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo footer-logo">
+                    <span class="logo-icon">✦</span>
+                    <div class="logo-text">
+                        <span class="logo-name">L'Avenue</span>
+                        <span class="logo-sub">des Parfums</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Parfums originaux importés de France et d'Espagne, livrés partout au Maroc.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <a href="index.html">Accueil</a>
+                <a href="products.html">Tous les Produits</a>
+            </div>
+            <div class="footer-col">
+                <h4>Informations</h4>
+                <a href="contact.html">Contact</a>
+                <a href="#">Politique de Livraison</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>📱 +212 6XX-XXXXXX</p>
+                <p>📧 contact@lavenue-parfums.ma</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 L'Avenue des Parfums. <span>Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Votre Panier</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">0 MAD</span>
+            </div>
+        </div>
+    </aside>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            loadCheckoutSummary();
+
+            document.getElementById('submitOrder').addEventListener('click', () => {
+                const form = document.getElementById('checkoutForm');
+                const firstName = document.getElementById('firstName').value;
+                const lastName = document.getElementById('lastName').value;
+                const phone = document.getElementById('phone').value;
+                const city = document.getElementById('city').value;
+                const address = document.getElementById('address').value;
+
+                if (!firstName || !lastName || !phone || !city || !address) {
+                    alert('Veuillez remplir tous les champs obligatoires');
+                    return;
+                }
+
+                let message = '🛒 Nouvelle commande :\n\n';
+                message += `👤 Nom : ${firstName} ${lastName}\n`;
+                message += `📱 Tél : ${phone}\n`;
+                message += `📍 Ville : ${city}\n`;
+                message += `🏠 Adresse : ${address}\n\n`;
+                message += '📦 Produits :\n';
+
+                cart.forEach(item => {
+                    const product = products.find(p => p.id === item.id);
+                    if (product) {
+                        message += `  • ${product.name} x${item.qty} — ${product.price * item.qty} MAD\n`;
+                    }
+                });
+
+                const shipping = 30;
+                message += `\nLivraison: ${shipping} MAD`;
+                message += `\nTotal: ${getCartTotal() + shipping} MAD`;
+
+                const payment = document.querySelector('input[name="payment"]:checked').value;
+                message += `\n\nPaiement: ${payment === 'cod' ? 'À la livraison' : 'Virement bancaire'}`;
+
+                window.open(`https://wa.me/212600177640?text=${encodeURIComponent(message)}`, '_blank');
+            });
+        });
+    </script>
+</body>
+</html>

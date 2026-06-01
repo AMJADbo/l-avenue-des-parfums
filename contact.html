@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — L'Avenue des Parfums</title>
+    <meta name="description" content="Contactez-nous par WhatsApp, email ou formulaire. Nous sommes à votre disposition.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span class="top-bar-text">Livraison gratuite à partir de 200 DH | توصيل مجاني ابتداءً من 200 درهم</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-content">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✦</span>
+                <div class="logo-text">
+                    <span class="logo-name">L'Avenue</span>
+                    <span class="logo-sub">des Parfums</span>
+                </div>
+            </a>
+
+            <nav class="nav" id="mainNav">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="products.html" class="nav-link">Tous les Produits</a>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link">Catégories <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></a>
+                    <div class="dropdown-menu">
+                        <a href="products.html?cat=homme">Homme</a>
+                        <a href="products.html?cat=femme">Femme</a>
+                        <a href="products.html?cat=unisexe">Unisexe</a>
+                        <a href="products.html?cat=decants">Décants</a>
+                        <a href="products.html?cat=coffrets">Coffrets</a>
+                        <a href="products.html?cat=100ml">100 ml</a>
+                    </div>
+                </div>
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-link">Marques <svg width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></a>
+                    <div class="dropdown-menu">
+                        <a href="products.html?brand=afnan">Afnan</a>
+                        <a href="products.html?brand=french avenue">French Avenue</a>
+                        <a href="products.html?brand=armaf">Armaf</a>
+                        <a href="products.html?brand=lattafa">Lattafa</a>
+                        <a href="products.html?brand=Yves Saint Laurent">Yves Saint Laurent</a>
+                        <a href="products.html?brand=JeanPaulGaultier">Jean Paul Gaultier</a>
+                        <a href="products.html?brand=Prada">Prada</a>
+                        <a href="products.html?brand=Armani">Armani</a>
+                        
+                    </div>
+                </div>
+                <a href="products.html?cat=promo" class="nav-link">Promotions</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="action-btn search-toggle" id="searchToggle" aria-label="Rechercher">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                </button>
+                <a href="#" class="action-btn wishlist-btn" aria-label="Favoris">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    <span class="badge" id="wishlistCount">0</span>
+                </a>
+                <button class="action-btn cart-btn" id="cartToggle" aria-label="Panier">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="search-bar" id="searchBar">
+            <div class="container">
+                <div class="search-input-wrap">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    <input type="text" id="searchInput" placeholder="Rechercher un parfum...">
+                    <button class="search-close" id="searchClose">&times;</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>Contactez-nous</h1>
+        <p>Nous sommes à votre disposition pour toute question</p>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Parlons ensemble</h2>
+                <p>N'hésitez pas à nous contacter par le moyen qui vous convient le mieux. Notre équipe vous répondra dans les plus brefs délais.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p>Réponse rapide en quelques minutes</p>
+                        <a href="https://wa.me/212600177640" class="btn btn-whatsapp btn-sm" style="margin-top:8px;">
+                            <span>Envoyer un message</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>contact@lavenue-parfums.ma</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <h4>Localisation</h4>
+                        <p>Maroc — Livraison nationale</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div>
+                        <h4>Horaires</h4>
+                        <p>Lundi - Samedi : 9h - 20h</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 24px;">Envoyez-nous un message</h3>
+                <form onsubmit="return false;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nom complet</label>
+                            <input type="text" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Téléphone</label>
+                            <input type="tel" placeholder="+212 6XX-XXXXXX" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="votre@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Sujet</label>
+                        <select>
+                            <option value="">Choisir un sujet</option>
+                            <option value="info">Information produit</option>
+                            <option value="commande">Suivi de commande</option>
+                            <option value="retour">Retour / Échange</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Votre message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo footer-logo">
+                    <span class="logo-icon">✦</span>
+                    <div class="logo-text">
+                        <span class="logo-name">L'Avenue</span>
+                        <span class="logo-sub">des Parfums</span>
+                    </div>
+                </div>
+                <p class="footer-desc">Parfums originaux importés de France et d'Espagne, livrés partout au Maroc.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <a href="index.html">Accueil</a>
+                <a href="products.html">Tous les Produits</a>
+                <a href="products.html?cat=homme">Homme</a>
+                <a href="products.html?cat=femme">Femme</a>
+            </div>
+            <div class="footer-col">
+                <h4>Informations</h4>
+                <a href="#">À Propos</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Politique de Livraison</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>📱 +212 6XX-XXXXXX</p>
+                <p>📧 contact@lavenue-parfums.ma</p>
+                <p>📍 Maroc</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 L'Avenue des Parfums. <span>Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Votre Panier</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">Votre panier est vide</div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">0 MAD</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-full">Commander</a>
+        </div>
+    </aside>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/212600177640" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
